@@ -422,7 +422,7 @@ EVENTS: dict[int, dict[str, Alert | AlertCallbackType]] = {
       "Car Detected in Blindspot",
       "",
       AlertStatus.userPrompt, AlertSize.small,
-      Priority.LOW, VisualAlert.none, AudibleAlert.prompt, .1),
+      Priority.LOW, VisualAlert.none, AudibleAlert.none, .1),
   },
 
   EventName.laneChange: {
@@ -893,7 +893,7 @@ if HARDWARE.get_device_type() == 'mici':
         "Car in Blindspot",
         "",
         AlertStatus.userPrompt, AlertSize.small,
-        Priority.LOW, VisualAlert.none, AudibleAlert.prompt, .1),
+        Priority.LOW, VisualAlert.none, AudibleAlert.none, .1),
     },
     EventName.steerSaturated: {
       ET.WARNING: Alert(
